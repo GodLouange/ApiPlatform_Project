@@ -9,3 +9,8 @@
 
 controllers:
     resource: routing.controllers
+
+# Connexion : POST /api/auth  {"username": "...", "password": "..."}  -> {"token": "..."}
+auth:
+    path: /api/auth
+    methods: ['POST']

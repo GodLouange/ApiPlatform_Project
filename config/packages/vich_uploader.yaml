@@ -1,0 +1,13 @@
+vich_uploader:
+    db_driver: orm
+    # pas de formulaires Twig : on est sur une API
+    form: false
+    twig: false
+    metadata:
+        type: attribute
+    mappings:
+        media_object:
+            uri_prefix: /uploads/medias
+            upload_destination: '%kernel.project_dir%/public/uploads/medias'
+            namer: Vich\UploaderBundle\Naming\SmartUniqueNamer
+            delete_on_remove: true

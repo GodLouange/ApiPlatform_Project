@@ -8,3 +8,13 @@
 /var/
 /vendor/
 ###< symfony/framework-bundle ###
+
+###> lexik/jwt-authentication-bundle ###
+/config/jwt/*.pem
+###< lexik/jwt-authentication-bundle ###
+
+# Photos uploadées
+/public/uploads/medias/*
+!/public/uploads/medias/.gitkeep
+
+.DS_Store

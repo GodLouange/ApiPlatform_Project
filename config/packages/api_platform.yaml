@@ -1,0 +1,28 @@
+api_platform:
+    title: API Bar
+    description: "API de gestion d'un bar : patron, barmans, serveurs, boissons et commandes."
+    version: 1.0.0
+    # Formats acceptés par l'API (json par défaut, multipart pour l'upload des photos)
+    formats:
+        json: ['application/json']
+        jsonld: ['application/ld+json']
+        multipart: ['multipart/form-data']
+    patch_formats:
+        json: ['application/merge-patch+json']
+    error_formats:
+        jsonproblem: ['application/problem+json']
+        json: ['application/json']
+    docs_formats:
+        jsonld: ['application/ld+json']
+        jsonopenapi: ['application/vnd.openapi+json']
+        html: ['text/html']
+    # Bouton "Authorize" dans la doc /api pour coller le token JWT
+    swagger:
+        api_keys:
+            JWT:
+                name: Authorization
+                type: header
+    defaults:
+        stateless: true
+        cache_headers:
+            vary: ['Content-Type', 'Authorization', 'Origin']
