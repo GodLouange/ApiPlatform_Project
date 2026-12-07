@@ -6,7 +6,7 @@ Elle gère le patron, les barmans, les serveurs, la carte des boissons (avec pho
 ## Membres du groupe
 
 - God-Louange
-- *(binôme : à compléter)*
+- Djenefing 
 
 ---
 
